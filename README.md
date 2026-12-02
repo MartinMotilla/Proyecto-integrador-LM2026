@@ -1,3 +1,4 @@
+
 # 🕯️ Proyecto Integrador: Colección Cofrade
 
 > «Detrás de cada artículo cofrade hay una historia, una devoción y un recuerdo de la Semana Santa».
@@ -6,18 +7,18 @@
 
 ## 📋 Ficha del proyecto
 
-| Dato | Información |
-|---|---|
-| **Proyecto** | Colección Cofrade |
-| **Autor** | Martín Alexey Motilla Ayuso |
-| **Usuario de GitHub** | martinmotilla |
-| **Curso** | 1.º DAM |
-| **Ciclo formativo** | Desarrollo de Aplicaciones Multiplataforma |
-| **Asignatura** | Lenguaje de Marcas y Sistemas de Gestión de Información |
-| **Centro** | MEDAC |
-| **Curso académico** | 2026/2027 |
-| **Tecnologías** | HTML5, CSS3, XML, DTD y XSD |
-| **Objetivo** | Conseguir en 2028 el Guinness World Records con la colección cofrade más grande del mundo |
+| Dato                        | Información                                                                                |
+| --------------------------- | ------------------------------------------------------------------------------------------- |
+| **Proyecto**          | Colección Cofrade                                                                          |
+| **Autor**             | Martín Alexey Motilla Ayuso                                                                |
+| **Usuario de GitHub** | martinmotilla                                                                               |
+| **Curso**             | 1.º DAM                                                                                    |
+| **Ciclo formativo**   | Desarrollo de Aplicaciones Multiplataforma                                                  |
+| **Asignatura**        | Lenguaje de Marcas y Sistemas de Gestión de Información                                   |
+| **Centro**            | MEDAC                                                                                       |
+| **Curso académico**  | 2026/2027                                                                                   |
+| **Tecnologías**      | HTML5, CSS3, XML, DTD y XSD                                                                 |
+| **Objetivo**          | Conseguir en 2028 un Guinness World Records con la colección cofrade más grande del mundo |
 
 **✝️ Una colección que crece con la Semana Santa y conserva la historia de cada artículo.**
 
@@ -44,7 +45,7 @@ Este proyecto consiste en desarrollar una página web dedicada a mi colección d
 
 Soy coleccionista de artículos cofrades desde 2019 y mi objetivo es conseguir en 2028 un **Guinness World Records** con la colección cofrade más grande del mundo.
 
-Actualmente, mi colección cuenta con más de 1000 artículos de diferentes hermandades, agrupaciones, ciudades, barrios, pueblos y años.
+Actualmente, mi colección cuenta con **1.056 artículos** de diferentes hermandades, agrupaciones, ciudades, barrios, pueblos y años.
 
 La colección está formada por artículos de todo tipo, desde estampitas y medallitas hasta libros, revistas, calendarios y programas de Semana Santa.
 
@@ -169,6 +170,7 @@ Proyecto-integrador-LM2026/
 │   ├── Favicon.png
 │   ├── guinness rold record 2027.png
 │   ├── gwr_2027.jpg
+│   ├── jesus.png
 │   ├── libro-gwr.jpg
 │   ├── san pablo.jpg
 │   └── virgen macarena.jpg
@@ -246,12 +248,12 @@ El formulario utiliza:
 
 - Grupos de campos (`fieldset`) con sus correspondientes leyendas (`legend`).
 - Etiquetas (`label`) asociadas a sus campos.
-- Campo de texto (`text`).
-- Campo de correo electrónico (`email`).
-- Campo de teléfono (`tel`).
-- Campo numérico (`number`).
-- Campo de fecha (`date`).
-- Botones de opción (`radio`).
+- Campo de texto (`type="text"`).
+- Campo de correo electrónico (`type="email"`).
+- Campo de teléfono (`type="tel"`).
+- Campo numérico (`type="number"`).
+- Campo de fecha (`type="date"`).
+- Botones de opción (`type="radio"`).
 - Selector múltiple de tipos de artículos (`select`).
 - Área de texto (`textarea`).
 - Botones para enviar y borrar los datos (`submit` y `reset`).
@@ -268,18 +270,20 @@ El método GET permite enviar los datos mediante la dirección URL, mientras que
 
 Finalmente, he dejado el formulario con `method="post"` porque los datos se envían en el cuerpo de la petición y no aparecen directamente en la dirección URL.
 
+El método POST por sí solo no cifra los datos. Para proteger la información durante el envío es necesario utilizar HTTPS.
+
 El formulario utiliza `action="#"`, por lo que actualmente no está conectado a un servidor que almacene o procese los datos.
 
 ### Validación W3C
 
 He comprobado las páginas HTML mediante el validador W3C.
 
-| Página | Resultado |
-|---|---|
+| Página            | Resultado   |
+| ------------------ | ----------- |
 | `articulos.html` | Sin errores |
-| `contacto.html` | Sin errores |
+| `contacto.html`  | Sin errores |
 
-## Tarea 6-7: Trabajo realizado en la UD6-UD7
+## 10. Tarea 6-7: Trabajo realizado en la UD6-UD7
 
 En estas unidades he ampliado las páginas web incorporando nuevos elementos HTML5 y mejorando su presentación mediante CSS.
 
@@ -323,7 +327,7 @@ Los cuatro archivos multimedia tienen un tamaño individual inferior a 10 MB.
 
 He utilizado el elemento `progress` para representar visualmente el crecimiento de mi colección.
 
-El indicador muestra 1.050 artículos registrados respecto al objetivo de 100.000.
+El indicador muestra **1.056 artículos registrados** respecto al objetivo de 100.000.
 
 ### Preguntas frecuentes
 
