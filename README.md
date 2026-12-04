@@ -1,125 +1,98 @@
-
 # 🕯️ Proyecto Integrador: Colección Cofrade
 
-> «Detrás de cada artículo cofrade hay una historia, una devoción y un recuerdo de la Semana Santa».
+> Detrás de cada artículo cofrade hay una historia, una devoción y un recuerdo de la Semana Santa.
+
+## 📌 Datos del proyecto
+
+- **Autor:** Martín Alexey Motilla Ayuso
+- **Usuario de GitHub:** `martinmotilla`
+- **Curso:** 1.º DAM
+- **Ciclo formativo:** Desarrollo de Aplicaciones Multiplataforma
+- **Asignatura:** Lenguaje de Marcas y Sistemas de Gestión de Información
+- **Centro:** MEDAC
+- **Curso académico:** 2026/2027
+- **Tecnologías principales:** HTML5, CSS3 y XML
+- **Objetivo:** conseguir un Guinness World Record en 2028.
+
+### Conceptos principales
+
+- **Colección:** conjunto de artículos cofrades reunidos a lo largo del tiempo.
+- **Artículo:** cada elemento que forma parte de la colección.
+- **Hermandad o agrupación:** entidad cofrade relacionada con un artículo.
+- **Figuras:** imágenes o representaciones de los titulares, tanto principales como secundarios.
+- **Localidad:** lugar de procedencia del artículo.
+- **Banda:** formación musical relacionada con una hermandad o agrupación.
+- **Colaborador:** persona o negocio que aporta artículos a la colección.
+- **Adquisición:** incorporación de un nuevo artículo a la colección.
 
 ---
 
-## 📋 Ficha del proyecto
+## 1. 📖 Descripción del proyecto
 
-| Dato                        | Información                                                                                |
-| --------------------------- | ------------------------------------------------------------------------------------------- |
-| **Proyecto**          | Colección Cofrade                                                                          |
-| **Autor**             | Martín Alexey Motilla Ayuso                                                                |
-| **Usuario de GitHub** | martinmotilla                                                                               |
-| **Curso**             | 1.º DAM                                                                                    |
-| **Ciclo formativo**   | Desarrollo de Aplicaciones Multiplataforma                                                  |
-| **Asignatura**        | Lenguaje de Marcas y Sistemas de Gestión de Información                                   |
-| **Centro**            | MEDAC                                                                                       |
-| **Curso académico**  | 2026/2027                                                                                   |
-| **Tecnologías**      | HTML5, CSS3, XML, DTD y XSD                                                                 |
-| **Objetivo**          | Conseguir en 2028 un Guinness World Records con la colección cofrade más grande del mundo |
+**Colección Cofrade** es un proyecto personal dedicado a reunir, organizar y conservar artículos relacionados con la Semana Santa.
 
-**✝️ Una colección que crece con la Semana Santa y conserva la historia de cada artículo.**
+La colección comenzó en 2019 y actualmente cuenta con **1.065 artículos** de diferentes hermandades, agrupaciones y localidades.
 
-## Entidades del proyecto
+El objetivo principal es conseguir en 2028 un Guinness World Record con la colección cofrade más grande del mundo, alcanzando un mínimo de **100.000 artículos**.
 
-En este proyecto se identifican las siguientes entidades principales:
+El proyecto permite mostrar parte de la colección, consultar información sobre los artículos y disponer de un formulario de contacto.
 
-- **Colección cofrade:** conjunto de artículos relacionados con la Semana Santa que forman parte de mi colección personal.
-- **Artículo:** cada objeto que forma parte de la colección, como estampitas, medallas, libros, revistas, programas o calendarios.
-- **Hermandad o agrupación:** entidad cofrade relacionada con los artículos de la colección.
-- **Figuras principales y secundarias:** imágenes o representaciones religiosas que aparecen en los artículos.
-- **Localidad:** ciudad, barrio o pueblo relacionado con la procedencia de cada artículo.
-- **Banda de música:** agrupación musical relacionada con determinados artículos o hermandades.
-- **Colaborador:** persona o negocio que participa en el crecimiento de la colección mediante donaciones.
-- **Adquisición:** incorporación de un artículo a la colección, identificada mediante su fecha de adquisición.
+## 2. 🎯 Objetivos del proyecto
 
-Estas entidades permiten organizar, clasificar y documentar los artículos, así como conocer su procedencia y su relación con la Semana Santa.
+Los objetivos principales son:
 
----
+- Crear una página web para presentar mi colección cofrade.
+- Organizar los artículos y sus características.
+- Mostrar información sobre las hermandades y agrupaciones.
+- Incorporar imágenes relacionadas con la Semana Santa.
+- Utilizar HTML5 para estructurar correctamente el contenido.
+- Aplicar CSS3 para mejorar el diseño y la presentación.
+- Incorporar contenido multimedia mediante audio y vídeo.
+- Crear formularios para recoger información de los visitantes.
+- Trabajar con documentos XML, DTD y XSD.
+- Mantener actualizada la información de la colección.
+- Alcanzar el objetivo de 100.000 artículos en 2028.
 
-## 1. Descripción del proyecto
+## 3. 🌐 Contenido de la página web
 
-Este proyecto consiste en desarrollar una página web dedicada a mi colección de artículos relacionados con la Semana Santa.
+El proyecto está organizado en tres páginas principales:
 
-Soy coleccionista de artículos cofrades desde 2019 y mi objetivo es conseguir en 2028 un **Guinness World Records** con la colección cofrade más grande del mundo.
+### Inicio — `proyecto/index.html`
 
-Actualmente, mi colección cuenta con **1.056 artículos** de diferentes hermandades, agrupaciones, ciudades, barrios, pueblos y años.
-
-La colección está formada por artículos de todo tipo, desde estampitas y medallitas hasta libros, revistas, calendarios y programas de Semana Santa.
-
-## 2. Objetivos del proyecto
-
-- Dar a conocer mi colección cofrade.
-- Mostrar los diferentes artículos que forman parte de ella.
-- Organizar los artículos por categorías.
-- Registrar los artículos recibidos y su fecha de adquisición.
-- Documentar el crecimiento de la colección.
-- Dar visibilidad a las personas y negocios que colaboran mediante donaciones.
-- Conseguir el Guinness World Records 2028.
-
-## 3. Contenido de la página web
-
-El sitio web está dividido en tres apartados principales:
-
-### 🏠 Inicio (`proyecto/index.html`)
-
-Es la página principal del proyecto.
+Es la página principal de la colección.
 
 Incluye:
 
-- Presentación personal y explicación de la colección.
-- Historia y evolución de la colección.
-- Objetivo Guinness World Records 2028.
-- Actualizaciones sobre los artículos recibidos.
-- Listado de los diferentes tipos de artículos.
-- Enlace a la página oficial de Guinness World Records.
-- Información general del proyecto.
-- Indicador de progreso de la colección.
-- Imágenes con sus correspondientes pies de foto.
+- Presentación personal de la colección.
+- Información sobre el objetivo Guinness World Records.
+- Indicador de progreso mediante la etiqueta HTML `<progress>`.
+- Historial de recepción de artículos.
+- Imágenes relacionadas con la Semana Santa.
 - Reproducción de audio y vídeo.
-- Preguntas frecuentes mediante elementos desplegables.
+- Información adicional mediante elementos desplegables.
 
-### 📦 Artículos (`proyecto/articulos.html`)
+### Artículos — `proyecto/articulos.html`
 
-Esta página muestra una tabla con información sobre los artículos de la colección.
+Esta página está destinada a mostrar y organizar los artículos de la colección.
 
-Los datos que se recogen son:
+Permite consultar información relacionada con los distintos elementos y sus características.
 
-- Número de artículo.
-- Tipo de artículo.
-- Hermandad o agrupación.
-- Figuras principales.
-- Figuras secundarias.
-- Ciudad, barrio o pueblo.
-- Si tiene música o no.
-- Banda de música.
+### Contacto — `proyecto/contacto.html`
 
-También incluye imágenes relacionadas con diferentes hermandades y agrupaciones, acompañadas de sus pies de foto, y una sección de preguntas frecuentes.
+Contiene un formulario para que los visitantes puedan facilitar sus datos y seleccionar información relacionada con la colección.
 
-### 📩 Contacto (`proyecto/contacto.html`)
+El formulario incorpora campos obligatorios y validaciones HTML5.
 
-Apartado destinado a facilitar la comunicación con otras personas que quieran colaborar con la colección.
+**Importante:** el formulario está preparado en HTML, pero todavía no está conectado a un servidor ni dispone de un sistema de almacenamiento de datos.
 
-Incluye:
+## 4. 📦 Tipos de artículos de la colección
 
-- Correo electrónico de contacto.
-- Información sobre los artículos que se pueden donar.
-- Formulario para introducir nombre, correo electrónico y teléfono.
-- Selector múltiple de tipos de artículos.
-- Campo numérico y campo de fecha.
-- Área de texto para escribir un mensaje.
-- Preguntas relacionadas con la Semana Santa y el material cofrade.
-- Botones para enviar o borrar el formulario.
-
-## 4. Tipos de artículos de la colección
-
-La colección incluye diferentes categorías:
+La colección incluye diferentes elementos relacionados con la Semana Santa:
 
 - Estampitas.
-- Holy cards.
-- Pósteres.
+- HolyCards.
+- Álbumes y sobres de HolyCards.
+- Posters.
 - Calendarios cofrades.
 - Medallitas.
 - Medallas de hermandades.
@@ -135,21 +108,41 @@ La colección incluye diferentes categorías:
 - Pins.
 - Llaveros.
 
-La colección está abierta a artículos de cualquier lugar y año. Cuanto más antiguo sea un artículo, más especial resulta para la colección.
+### Datos de los artículos
 
-## 5. Tecnologías y herramientas utilizadas
+Para llevar un control de la colección se utilizan datos como:
 
-- **HTML5:** estructura y contenido de las páginas web.
-- **CSS3:** diseño y presentación visual de los contenidos.
-- **XML:** organización y almacenamiento de información de los artículos.
-- **DTD y XSD:** tecnologías utilizadas para definir estructuras y validar documentos XML.
-- **Visual Studio Code:** editor utilizado para desarrollar el proyecto.
-- **Git:** control de versiones.
-- **GitHub:** alojamiento del repositorio y seguimiento de los cambios.
+- Fecha de adquisición.
+- Número de artículo de la colección.
+- Tipo de artículo.
+- Hermandad o agrupación.
+- Figuras relacionadas.
+- Localidad.
+- Música o banda, cuando corresponda.
 
-## 6. Estructura del proyecto
+La fecha de adquisición permite conocer cuándo se incorporó cada artículo.
 
-El proyecto está organizado en dos carpetas principales: `img/`, donde se almacenan las imágenes, y `proyecto/`, donde se encuentran las páginas web, los documentos XML, las hojas de estilo CSS y los archivos multimedia.
+El número de artículo permite llevar un control de los elementos que forman parte de la colección.
+
+## 5. 💻 Tecnologías utilizadas
+
+En el desarrollo del proyecto se han utilizado las siguientes tecnologías:
+
+| Tecnología | Utilización |
+|---|---|
+| HTML5 | Estructura y contenido de las páginas web. |
+| CSS3 | Diseño, colores, distribución y presentación. |
+| XML | Organización de los datos de los artículos. |
+| DTD | Definición de la estructura permitida en el XML. |
+| XSD | Validación de los datos y sus características. |
+| Java | Desarrollo del programa de validación XML. |
+| Visual Studio Code | Edición y desarrollo del proyecto. |
+| Git | Control de versiones. |
+| GitHub | Almacenamiento y publicación del repositorio. |
+
+## 6. 📁 Estructura del proyecto
+
+La organización general del proyecto es la siguiente:
 
 ```text
 Proyecto-integrador-LM2026/
@@ -185,10 +178,10 @@ Proyecto-integrador-LM2026/
     ├── datos.xsd
     │
     ├── CSS/
-    │   ├── articulos.css
-    │   ├── contacto.css
     │   ├── estilos.css
-    │   └── index.css
+    │   ├── index.css
+    │   ├── articulos.css
+    │   └── contacto.css
     │
     └── media/
         ├── saeta_cristo_san_isidoro.mp3
@@ -197,173 +190,178 @@ Proyecto-integrador-LM2026/
         └── saeta_cristo_san_isidoro.webm
 ```
 
-Cada carpeta tiene una función:
+## 7. 📋 Organización y seguimiento
 
-- **img:** contiene las imágenes utilizadas en el proyecto.
-- **proyecto:** contiene los archivos principales de la página web y los documentos XML.
-- **CSS:** almacena las hojas de estilo que controlan el diseño de las páginas.
-- **media:** contiene los archivos de audio y vídeo utilizados en la página principal.
-- **.gitignore:** contiene las reglas para excluir archivos y carpetas que no deben incorporarse al seguimiento de Git.
+El proyecto se ha desarrollado progresivamente durante el curso académico 2026/2027.
 
-## 7. Organización y seguimiento de la colección
+Para organizar el trabajo se han utilizado carpetas independientes para las imágenes, las hojas de estilo, los documentos XML y los archivos multimedia.
 
-Para llevar un control de los artículos, utilizo diferentes datos que permiten identificar cada incorporación:
+También se ha utilizado Git para controlar los cambios realizados y GitHub para conservar el repositorio.
 
-- **Número de artículo:** permite identificar cada artículo registrado.
-- **Fecha de adquisición:** permite saber cuándo recibí cada artículo.
-- **Tipo de artículo:** permite clasificarlo según su categoría.
-- **Hermandad o agrupación:** permite identificar su procedencia cofrade.
+El historial de versiones permite consultar las modificaciones y la evolución del proyecto.
 
-Además, quiero dedicar una sección del proyecto a las personas y negocios que colaboran con donaciones para reconocer su participación.
+## 8. 📚 Evolución del proyecto por unidades didácticas
 
-## 8. Entregas del proyecto
+El proyecto se ha ido ampliando a medida que se han trabajado los contenidos de la asignatura.
 
-- **UD1-UD2:** primera entrega del proyecto, trabajando con HTML y XML.
-- **UD3:** ampliación y mejora del sitio web, incorporando nuevos contenidos y estilos CSS.
-- **UD5:** incorporación de una tabla de artículos y un formulario de contacto.
-- **UD6-UD7:** ampliación de las páginas web con elementos HTML5, contenido multimedia, imágenes con pies de foto, preguntas frecuentes y mejoras de presentación mediante CSS.
+### UD1-UD2
 
-## 9. Trabajo realizado en la UD5: Tablas y formularios
+Inicio del proyecto y creación de la estructura básica de la página web.
 
-### Tabla de artículos
+### UD3
 
-En esta unidad he trabajado con la tabla de artículos de mi colección, utilizando diferentes elementos HTML para organizar los datos:
+Ampliación del contenido y organización de la información mediante HTML.
 
-- `<caption>` para añadir el título de la tabla.
-- `<thead>` para agrupar los encabezados.
-- `<tbody>` para agrupar los datos.
-- `<tfoot>` para incluir el resumen final.
-- `<th>` para identificar los encabezados de columnas y filas.
-- `<colgroup>` y `<col>` para organizar las columnas.
-- `colspan` para combinar celdas horizontalmente.
-- `rowspan` para combinar celdas verticalmente.
+### UD5
 
-También he utilizado los atributos `scope="col"` y `scope="row"` para mejorar la accesibilidad de la tabla.
+Incorporación de tablas y formularios para presentar información y recoger datos.
 
-### Formulario de contacto
+### UD6-UD7
 
-He creado un formulario para que otras personas puedan ponerse en contacto conmigo y ofrecer artículos para la colección.
+Mejora de la estructura semántica HTML5 e incorporación de contenido multimedia, figuras, preguntas frecuentes y estilos CSS externos.
 
-El formulario utiliza:
+Cada unidad ha permitido ampliar las funcionalidades y mejorar la presentación de la colección.
 
-- Grupos de campos (`fieldset`) con sus correspondientes leyendas (`legend`).
-- Etiquetas (`label`) asociadas a sus campos.
-- Campo de texto (`type="text"`).
-- Campo de correo electrónico (`type="email"`).
-- Campo de teléfono (`type="tel"`).
-- Campo numérico (`type="number"`).
-- Campo de fecha (`type="date"`).
-- Botones de opción (`type="radio"`).
-- Selector múltiple de tipos de artículos (`select`).
-- Área de texto (`textarea`).
-- Botones para enviar y borrar los datos (`submit` y `reset`).
+## 9. 📝 UD5: Tablas y formularios
 
-También he utilizado atributos de validación como `required`, `minlength`, `maxlength`, `min`, `max`, `pattern` y `title` para controlar los datos introducidos.
+Durante esta unidad se trabajó con tablas HTML y formularios.
 
-### Prueba del método GET
+### Tablas
 
-Durante la comprobación del formulario he utilizado una dirección local de Live Preview para abrir la página de contacto.
+Se utilizaron para organizar y presentar información de forma estructurada.
 
-El método GET permite enviar los datos mediante la dirección URL, mientras que el método POST los envía en el cuerpo de la petición.
+### Formularios
 
-### ¿Por qué utilizo POST?
+El formulario de contacto incluye distintos campos:
 
-Finalmente, he dejado el formulario con `method="post"` porque los datos se envían en el cuerpo de la petición y no aparecen directamente en la dirección URL.
+- Nombre.
+- Correo electrónico.
+- Teléfono.
+- Selección de artículos.
+- Cantidad.
+- Mensaje.
 
-El método POST por sí solo no cifra los datos. Para proteger la información durante el envío es necesario utilizar HTTPS.
+Se han utilizado atributos de validación HTML5 como:
 
-El formulario utiliza `action="#"`, por lo que actualmente no está conectado a un servidor que almacene o procese los datos.
+- `required`: establece que un campo es obligatorio.
+- `maxlength`: limita la longitud máxima.
+- `minlength`: establece una longitud mínima.
+- `pattern`: permite definir un patrón de validación.
+- `min` y `max`: establecen valores mínimos y máximos.
 
-### Validación W3C
+### Métodos GET y POST
 
-He comprobado las páginas HTML mediante el validador W3C.
+- **GET:** envía los datos mediante la dirección URL.
+- **POST:** envía los datos en el cuerpo de la petición HTTP.
 
-| Página            | Resultado   |
-| ------------------ | ----------- |
-| `articulos.html` | Sin errores |
-| `contacto.html`  | Sin errores |
+El método POST no cifra los datos por sí mismo. Para proteger la comunicación es necesario utilizar HTTPS.
 
-## 10. Tarea 6-7: Trabajo realizado en la UD6-UD7
+En este proyecto el formulario utiliza `action="#"` y `method="post"`, pero no está conectado a un servidor.
 
-En estas unidades he ampliado las páginas web incorporando nuevos elementos HTML5 y mejorando su presentación mediante CSS.
+### Validación HTML
+
+Se ha utilizado el validador del W3C para comprobar los documentos HTML.
+
+| Archivo | Resultado |
+|---|---|
+| `articulos.html` | Sin errores. |
+| `contacto.html` | Sin errores. |
+
+## 10. 🎬 UD6-UD7: HTML5 semántico y CSS
+
+En esta unidad se amplió el proyecto mediante elementos semánticos y contenido multimedia.
 
 ### Estructura semántica
 
-He trabajado con elementos semánticos para organizar el contenido de las páginas:
+Se han utilizado elementos HTML5 como:
 
-- `header` para la cabecera.
-- `nav` para la navegación.
-- `main` para el contenido principal.
-- `section` para dividir los contenidos en apartados.
-- `article` para organizar contenidos independientes.
-- `aside` para información complementaria.
-- `footer` para el pie de página.
+- `<header>`: cabecera de la página.
+- `<nav>`: navegación.
+- `<main>`: contenido principal.
+- `<section>`: agrupación de contenido relacionado.
+- `<article>`: contenido independiente.
+- `<aside>`: información complementaria.
+- `<footer>`: pie de página.
 
-### Imágenes y pies de foto
+Se evita utilizar etiquetas antiguas de presentación y se separa el contenido del diseño mediante hojas de estilo externas.
 
-He utilizado los elementos `figure` y `figcaption` para agrupar imágenes con sus correspondientes descripciones.
+### Figuras e imágenes
 
-De esta forma, las imágenes de las hermandades y agrupaciones aparecen acompañadas de un texto que permite identificarlas.
+Se han utilizado los elementos:
 
-### Audio y vídeo
+- `<figure>` para agrupar contenido visual.
+- `<figcaption>` para añadir una descripción a las figuras.
 
-En la página principal he incorporado un reproductor de audio con dos formatos:
+### Audio
+
+Se ha incorporado una saeta relacionada con el Cristo de las Tres Caídas de San Isidoro.
+
+Se ofrecen dos formatos:
 
 - MP3.
 - OGG.
 
-También he añadido un reproductor de vídeo con dos formatos:
+Se utiliza la etiqueta `<audio>` con el atributo `controls` para permitir la reproducción.
+
+### Vídeo
+
+También se ha incorporado un vídeo relacionado con la misma saeta.
+
+Se ofrecen dos formatos:
 
 - MP4.
 - WebM.
 
-Los reproductores utilizan el atributo `controls` para permitir al usuario controlar la reproducción.
-
-El vídeo también utiliza `preload="metadata"` y una imagen de portada mediante el atributo `poster`.
-
-Los cuatro archivos multimedia tienen un tamaño individual inferior a 10 MB.
-
-### Indicador de progreso
-
-He utilizado el elemento `progress` para representar visualmente el crecimiento de mi colección.
-
-El indicador muestra **1.056 artículos registrados** respecto al objetivo de 100.000.
+Se utiliza la etiqueta `<video>` con los atributos `controls`, `preload="metadata"` y `poster`.
 
 ### Preguntas frecuentes
 
-He incorporado los elementos `details` y `summary` para crear preguntas frecuentes desplegables.
+Se han incorporado elementos:
 
-Estos elementos permiten mostrar u ocultar información cuando el usuario pulsa sobre cada pregunta.
+- `<details>` para mostrar información desplegable.
+- `<summary>` para identificar el contenido de cada apartado.
 
-En las páginas de Inicio y Artículos he incluido tres preguntas frecuentes en cada una.
+Uno de los apartados aparece abierto inicialmente mediante el atributo `open`.
+
+### Indicador de progreso
+
+Se utiliza la etiqueta `<progress>` para representar el avance hacia el objetivo de 100.000 artículos.
+
+El estado actual es:
+
+- **Artículos registrados:** 1.065.
+- **Objetivo:** 100.000.
+- **Progreso mostrado:** 1 %.
 
 ### Hojas de estilo CSS
 
-He organizado los estilos en varias hojas CSS para separar los estilos generales de los específicos de cada página:
+Los estilos se encuentran separados del HTML mediante hojas de estilo externas:
 
-- `estilos.css`: estilos comunes.
-- `index.css`: estilos específicos de Inicio.
-- `articulos.css`: estilos específicos de Artículos.
-- `contacto.css`: estilos específicos de Contacto.
+- `estilos.css`
+- `index.css`
+- `articulos.css`
+- `contacto.css`
 
-## 11. Autor
+Esta separación facilita el mantenimiento y la organización del diseño.
+
+## 11. 👨‍💻 Autor
 
 **Martín Alexey Motilla Ayuso**
 
-1.º DAM – Desarrollo de Aplicaciones Multiplataforma.
+- GitHub: [martinmotilla](https://github.com/martinmotilla)
+- Ciclo formativo: 1.º DAM.
+- Centro educativo: MEDAC.
+- Asignatura: Lenguaje de Marcas y Sistemas de Gestión de Información.
+- Curso académico: 2026/2027.
 
-Asignatura: Lenguaje de Marcas y Sistemas de Gestión de Información.
+Este proyecto forma parte de mi aprendizaje como estudiante de Desarrollo de Aplicaciones Multiplataforma y representa también una afición personal por el mundo cofrade.
 
-Centro: MEDAC.
+## 12. 📖 Palabra del día
 
-Curso académico: 2026/2027.
+### LEGADO
 
-## 12. Palabra del día
+Un legado es aquello que dejamos como recuerdo o enseñanza para las generaciones futuras.
 
-### DÍA
+Mi colección representa un proyecto personal en el que cada artículo conserva una historia, una hermandad, una localidad o un recuerdo relacionado con la Semana Santa.
 
-Cada día es una nueva oportunidad para seguir haciendo crecer esta colección cofrade.
-
-Detrás de cada artículo hay una historia, un recuerdo y una parte de la tradición de la Semana Santa que merece conservarse.
-
-**En 2028 lo consigo.** 🕯️
+En 2028 lo consigo. 🏆
